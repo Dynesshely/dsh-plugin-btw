@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This repository is archived.** Development has moved to the [Deepseek-Harness-Plus](https://github.com/Dynesshely/Deepseek-Harness-Plus) monorepo: [`packages/dsh-plugin-btw`](https://github.com/Dynesshely/Deepseek-Harness-Plus/tree/main/packages/dsh-plugin-btw).
+
 <div align="center">
 
 <img src="assets/banner.jpg" alt="dsh-plugin-btw — side questions, off the main line" width="100%" />
